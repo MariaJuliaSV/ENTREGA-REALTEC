@@ -1,0 +1,26 @@
+01/01/2026;CAIXA;C;1000.0;Saldo inicial
+02/01/2026;CAIXA;D;200.0;Compra insumos
+02/01/2026;BANCO;C;500.0;Recebimento cliente
+03/01/2026;CAIXA;D;900.0;Pagamento fornecedor
+03/01/2026;BANCO;D;100.0;Tarifa bancaria
+2026-01-04;BANCO;C;1200.00;Transferencia recebida
+2026-01-04;ESTOQUE;C;300.00;Ajuste inventario
+2026-01-05;CAIXA;D;150.00;Despesa transporte
+2026-01-05;BANCO;D;2000.00;Compra equipamento
+2026-01-06;ESTOQUE;D;50.00;Perda mercadoria
+2026-01-06;FORNECEDORES;C;800.00;Credito negociacao
+2026-01-07;FORNECEDORES;D;300.00;Pagamento parcial
+2026-01-07;CAIXA;C;400.00;Venda a vista
+2026-01-08;INVESTIMENTOS;C;1000.00;Aplicacao inicial
+2026-01-08;INVESTIMENTOS;D;1500.00;Resgate emergencial
+2026-01-09;BANCO;D;100.00;Taxa manutencao
+2026-01-09;ESTOQUE;D;500.00;Baixa estoque
+2026-01-10;CAIXA;D;2000.00;Compra grande
+2026-01-10;FORNECEDORES;D;600.00;Quitacao divida
+2026-01-11;BANCO;C;250.00;Deposito extra
+2026-01-11;INVESTIMENTOS;C;700.00;Rendimento
+2026-01-12;CAIXA;C;300.00;Receita servico
+2026-01-12;ESTOQUE;C;200.00;Reposicao material
+2026-01-13;FORNECEDORES;D;700.00;Pagamento final
+2026-01-13;BANCO;D;50.00;Tarifa adicional
+
